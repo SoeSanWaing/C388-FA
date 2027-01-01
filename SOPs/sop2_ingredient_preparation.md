@@ -1,7 +1,7 @@
 # SOP-2: Ingredient Preparation, Storage and Discard Times
 
 **Shop:** Sunny Sip Bubble Tea (fictional shop for a student project)
-**Document ID:** SOP-2 | **Version:** 3.0 | **Effective:** 1 January 2027
+**Document ID:** SOP-2 | **Version:** 3.1 | **Effective:** 1 January 2027
 **Owner:** Shop Manager | **Applies to:** All crew who prepare or store ingredients
 
 > This is a fictional document. All numbers, machines and rules are invented for a student project. It is not real food-safety advice.
@@ -44,7 +44,7 @@
 
 2.11 **Discard at once, even before the discard time,** if you see mould, slime, a sour or strange smell, bubbling, a bulging pack or fruit that is rotten.
 
-2.12 **Prepare-next-batch alert.** Some items take time to make. Each has an alert time in section 11: the tablet reminds the crew that long before the discard time. When you see the alert, start the next batch so that the shop never runs out.
+2.12 **Prepare-next-batch alert.** Some items take time to make. Each has an alert time in section 11, counted back from the discard time. When you print the label, set Alert Timer TM-2 (a timer with several alarms, kept for batch alerts only) for the alert time. When it rings, start the next batch so that the shop never runs out.
 
 2.13 Sunny Sip does not use frozen ingredients.
 
@@ -54,7 +54,7 @@
 
 ### 3.1 Equipment
 
-3.1.1 **Tools:** Pot A (20 L stainless steel pot with lid, for pearls only), Induction Hob H1, Colander C1, Digital Scale SC-1, Timer T1, Long Spoon LS-1, Container PC-5 (5 L, lidded), Pearl Ladle PL-1 (for serving), Label Printer LP-1.
+3.1.1 **Tools:** Pot A (20 L stainless steel pot with lid, for pearls only), Induction Hob H1, Colander C1, Digital Scale SC-1, Timer TM-1, Long Spoon LS-1, Container PC-5 (5 L, lidded), Pearl Ladle PL-1 (for serving), Label Printer LP-1.
 
 3.1.2 Do not cook pearls in any other pot, rice cooker or kettle.
 
@@ -65,7 +65,7 @@
 | Half batch | 500 g | 5 L | 25 min | 20 min | 150 mL | 1.1 kg | 14 Regular or 9 Large |
 | Standard batch | 1 kg | 10 L | 25 min | 20 min | 300 mL | 2.2 kg | 27 Regular or 18 Large |
 
-A Regular portion of pearls is 2 ladles (about 80 g). A Large portion is 3 ladles (about 120 g). The largest batch is 1 kg of dried pearls.
+A Regular portion of pearls is 2 ladles (about 80 g). A Large portion is 3 ladles (about 120 g). The largest batch is 1 kg of dried pearls. A standard batch takes about 65 minutes from cold water to tossing.
 
 **Stage 1: Cooking**
 
@@ -74,11 +74,11 @@ A Regular portion of pearls is 2 ladles (about 80 g). A Large portion is 3 ladle
 3. While the water heats, weigh the dried pearls on SC-1 and set them aside. Do not weigh them earlier.
 4. When the water is boiling hard, add the pearls and stir with LS-1 so that they do not stick to the bottom.
 5. When the pearls float (about 2 minutes), reduce the hob to power level 4. Cover the pot.
-6. Set Timer T1 for 25 minutes. Stir every 5 minutes.
+6. Set Timer TM-1 for 25 minutes. Stir every 5 minutes.
 
 **Stage 2: Resting and rinsing**
 
-7. When the timer rings, turn the hob off. Keep the lid on. Let the pearls rest in the pot for 20 minutes. Set Timer T1.
+7. When the timer rings, turn the hob off. Keep the lid on. Let the pearls rest in the pot for 20 minutes. Set Timer TM-1.
 8. After the rest, drain the pearls in Colander C1. Rinse under cool running water for 10 seconds, turning them gently.
 9. Taste one pearl (use a Tasting Spoon TS-1). See section 3.4.
 
@@ -253,7 +253,7 @@ A Regular cup uses 30 mL of foam and a Large cup uses 60 mL. A standard batch ma
 
 ### 6.1 Equipment
 
-6.1.1 **Tools:** Tea Brewers TB-2 and TB-3, Digital Scale SC-1, Probe Thermometer PT-1, Tea Basket TK-1, Timer T1, Long Spoon LS-1, Tasting Spoons TS-1, Container CT-5, Label Printer LP-1.
+6.1.1 **Tools:** Tea Brewers TB-2 and TB-3, Digital Scale SC-1, Probe Thermometer PT-1, Tea Basket TK-1, Timer TM-1, Long Spoon LS-1, Tasting Spoons TS-1, Container CT-5, Label Printer LP-1.
 
 6.1.2 Each brewer has two 10 L tanks. TB-2: Tank 1 is black tea, Tank 2 is jasmine green tea. TB-3: Tank 1 is oolong tea, Tank 2 is Earl Grey tea. Do not use a tank for a different tea.
 
@@ -271,7 +271,7 @@ A Regular cup uses 30 mL of foam and a Large cup uses 60 mL. A standard batch ma
 1. Check that the tank is empty and clean. Rinse it with hot water for 30 seconds and drain.
 2. Weigh the leaves on SC-1 into Tea Basket TK-1.
 3. Choose the tea program on the brewer. When the water reaches the set temperature, check it with PT-1 in the centre of the tank. It must be within 2 degrees Celsius of the table value.
-4. Put the basket in the tank and start the BREW program. Set Timer T1 for the steep time as a second check.
+4. Put the basket in the tank and start the BREW program. Set Timer TM-1 for the steep time as a second check.
 5. Close the lid without locking it, to let steam out.
 6. At the beep, **remove the basket straight away.** Do not squeeze it.
 7. Stir the tank gently with LS-1 for 10 seconds.
@@ -384,7 +384,7 @@ counted from the end of brewing. Never top up a tank with fresh tea. Empty and r
 
 8.1.3 At the drink station, milk is poured into Measuring Jug MJ-1 and kept in Chilled Well CW-1. **Discard any milk left in the jug 4 hours after it was poured.** Never pour milk back into the carton. Never top up an old jug.
 
-8.1.4 Milk that stays outside a fridge or CW-1 for more than 2 hours in total must be discarded.
+8.1.4 Milk that is above 5 degrees Celsius for more than 2 hours in total must be discarded. This includes milk left outside a fridge or CW-1, and milk in a faulty fridge (section 9.5).
 
 8.1.5 Good milk is white and smells fresh. Discard it if it is lumpy, yellow or smells sour.
 
@@ -398,11 +398,11 @@ counted from the end of brewing. Never top up a tank with fresh tea. Empty and r
 
 ### 8.4 Fructose syrup
 
-8.4.1 Fructose syrup is refilled into Dispenser D1 from a 5 L bag-in-box. Wipe the D1 nozzle every day. Discard syrup that is cloudy or smells sour. Do not top up D1 until the bag is empty.
+8.4.1 Fructose syrup is refilled into Dispenser D1 from a 5 L bag-in-box. Wipe the D1 nozzle every 4 hours and at closing (SOP-4, section 5.3). Discard syrup that is cloudy or smells sour. Do not top up D1 until the bag is empty.
 
 ### 8.5 House brown sugar syrup
 
-8.5.1 **Tools:** Digital Scale SC-1, Pot C (5 L, for syrup only), Induction Hob H1, Squeeze Bottles SB-2, Long Spoon LS-1, Timer T1.
+8.5.1 **Tools:** Digital Scale SC-1, Pot C (5 L, for syrup only), Induction Hob H1, Squeeze Bottles SB-2, Long Spoon LS-1, Timer TM-1.
 
 | Batch | Brown sugar | Water | Yield (about) |
 |---|---|---|---|
@@ -434,7 +434,7 @@ counted from the end of brewing. Never top up a tank with fresh tea. Empty and r
 
 9.1 **Fridge F1** (ingredients), **Fridge F2** (milk and whipping cream) and **Chilled Well CW-1** must all read **0 to 4 degrees Celsius**.
 
-9.2 Read each temperature display when you open the shop and when you close. Check CW-1 every 4 hours during service. Write the reading and your initials on the Temperature Log TL-1.
+9.2 Read each temperature display when you open the shop and when you close. Check CW-1 every 4 hours during service. Write the reading and your initials on the Temperature Log TR-1.
 
 9.3 Store food in lidded containers. Keep nothing on the floor. Use oldest items first.
 
@@ -442,11 +442,11 @@ counted from the end of brewing. Never top up a tank with fresh tea. Empty and r
 
 9.5 **Fridge fault steps:**
 
-1. Tell the Shift Supervisor straight away. Write the time of the first high reading on TL-1.
+1. Tell the Shift Supervisor straight away. Write the time of the first high reading on TR-1.
 2. Move the food to a fridge that is working. Do not open the faulty fridge door more than needed.
 3. Work out how long the food was above 5 degrees Celsius in total:
    - **Less than 2 hours:** the food can go back into a working fridge.
-   - **2 to 4 hours:** use it up during the same shift. Do not put it back in the fridge.
+   - **2 to 4 hours:** use it up during the same shift. Do not put it back in the fridge. **Fresh milk is an exception: discard it after more than 2 hours (section 8.1.4).**
    - **More than 4 hours, or you do not know:** **discard** it.
 4. This applies to milk, whipping cream, cream cheese, cheese foam, egg pudding, grass jelly, cut fruit, lime juice, opened or cut toppings and opened taro paste.
 5. Follow SOP-4, section 7 for the equipment fault and who to call.
@@ -481,7 +481,7 @@ counted from the end of brewing. Never top up a tank with fresh tea. Empty and r
 
 | Item | Where kept | Discard time | Alert: start the next batch | Label printed when |
 |---|---|---|---|---|
-| Cooked tapioca pearls | Room temperature, lidded PC-5 | 4 hours after draining | 60 min before discard | Pearls are drained |
+| Cooked tapioca pearls | Room temperature, lidded PC-5 | 4 hours after draining | 90 min before discard | Pearls are drained |
 | Grass jelly (made in shop) | Fridge F1 / CW-1 | 48 hours after cooking | 3 hours before discard | Jelly is cooked |
 | Aloe vera (opened) | Fridge F1 / CW-1 | 3 days after opening | n/a | Tub is opened |
 | Egg pudding (opened) | Fridge F1 / CW-1 | 48 hours after opening | n/a | Tub is opened |
@@ -508,3 +508,12 @@ counted from the end of brewing. Never top up a tank with fresh tea. Empty and r
 ## 12. Who to Ask
 
 12.1 For any question this SOP does not answer, ask the Shift Supervisor. If there is no Shift Supervisor on duty, call the Manager on the on-duty phone. The number is on the notice board.
+
+---
+
+## 13. Revision History
+
+| Version | Date | Changes |
+|---|---|---|
+| 3.0 | 18 December 2026 | Full version added to the team repository |
+| 3.1 | 1 January 2027 | Timer renamed TM-1 and Temperature Log renamed TR-1 so that no code is used twice. Batch alerts use Alert Timer TM-2 (2.12). Pearl alert changed from 60 to 90 minutes (11). One rule for warm milk (8.1.4, 9.5). D1 nozzle wiped every 4 hours (8.4.1). |

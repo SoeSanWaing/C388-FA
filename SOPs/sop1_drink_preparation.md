@@ -1,7 +1,7 @@
 # SOP-1: Drink Preparation
 
 **Shop:** Sunny Sip Bubble Tea (fictional shop for a student project)
-**Document ID:** SOP-1 | **Version:** 3.0 | **Effective:** 1 January 2027
+**Document ID:** SOP-1 | **Version:** 3.1 | **Effective:** 1 January 2027
 **Owner:** Shop Manager | **Applies to:** All crew at the drink station
 
 > This is a fictional document. All numbers, machines and rules are invented for a student project. It is not real food-safety advice.
@@ -49,7 +49,7 @@
 
 2.2.3 Put chilled items back into Chilled Well CW-1 straight after use. Never leave a tub on the counter.
 
-2.2.4 Weigh items given in grams on Digital Scale SC-1. Measure items given in mL with Measuring Jug MJ-1 or the mL marks on the shaker. Read the level at eye height with the jug on a flat counter.
+2.2.4 Weigh items given in grams on Digital Scale SC-1. Measure items given in mL with the correct measuring jug (section 4.3) or the mL marks on the shaker. Read the level at eye height with the jug on a flat counter.
 
 2.2.5 Every ingredient has its own utensil (section 4.4). Never use one utensil for two ingredients.
 
@@ -96,7 +96,7 @@
 
 3.2.1 There are five sweetness levels: 0%, 25%, 50%, 75% and 100% (normal).
 
-3.2.2 Sweetness is made with fructose syrup from Dispenser D1. One pump of D1 gives 10 mL. Pump into the empty shaker before anything else.
+3.2.2 Sweetness is made with fructose syrup from Dispenser D1. One pump of D1 gives 10 mL. Pump it into the shaker after the ice (section 5.1), unless the recipe card gives a different order.
 
 | Sweetness | Regular (pumps / mL) | Large (pumps / mL) |
 |---|---|---|
@@ -210,7 +210,7 @@
 
 4.3.1 **Shakers.** Shaker S1 (700 mL) for Regular cups and Shaker S2 (1,000 mL) for Large cups. Each has a fill line, ice marks 1 to 3, topping marks T1 to T3 and mL marks. Red-dot shakers are for drinks with milk; blue-dot shakers are for drinks with no milk (SOP-4, section 3.5).
 
-4.3.2 **Measuring Jug MJ-1** (500 mL, marked every 10 mL). For fresh milk only.
+4.3.2 **Measuring Jug MJ-1** (500 mL, marked every 10 mL). For fresh milk only. **Measuring Jug MJ-2** (100 mL, marked every 10 mL, heatproof). For hot water for matcha only. Never swap them.
 
 4.3.3 **Digital Scale SC-1** (1 g steps). For anything measured in grams.
 
@@ -267,7 +267,7 @@
 | House brown sugar syrup | Squeeze Bottle SB-2 | Squeezes (15 mL each) |
 | Fresh milk | Measuring Jug MJ-1 | mL |
 | Tea (to the fill line) | Shaker marks | Fill line, T1 to T3 |
-| Hot water for matcha | Measuring Jug MJ-1 | mL |
+| Hot water for matcha | Measuring Jug MJ-2 | mL |
 | Matcha powder | Matcha Spoon MA-1 | Level spoons (2 g) |
 | Toppings, fruit, taro paste | Their own utensil (section 4.4) | Portions |
 | Cheese foam | Cheese Foam Ladle CL-1 | Ladles (30 mL) |
@@ -298,7 +298,7 @@
 
 ### 5.2 Choosing the shaker
 
-5.2.1 Use the correct shaker. A shaker that has held milk must be washed before it is used for a drink with no milk (SOP-4, section 3.5).
+5.2.1 Use the correct shaker. A shaker that has held milk must be washed and sanitised before it is used for a drink with no milk (SOP-4, section 3.5).
 
 ### 5.3 Other methods
 
@@ -536,13 +536,13 @@ The recipe cards below follow the steps in section 5.1 unless they say otherwise
 
 ### 7.2 Matcha Milk Tea
 
-7.2.1 **Tools:** Matcha Spoon MA-1, Bowl BW-1, Matcha Whisk W1, Hot Water Dispenser HW-1, Measuring Jug MJ-1.
+7.2.1 **Tools:** Matcha Spoon MA-1, Bowl BW-1, Matcha Whisk W1, Hot Water Dispenser HW-1, Measuring Jug MJ-2 (hot water), Measuring Jug MJ-1 (milk).
 
 7.2.2 **Steps:**
 
 1. Fill the shaker with ice up to the ice mark and add the syrup.
 2. Put the matcha powder in Bowl BW-1: 3 level spoons (Regular) or 4 (Large).
-3. Add the hot water from HW-1: 40 mL (Regular) or 50 mL (Large).
+3. Measure the hot water from HW-1 in MJ-2 and add it: 40 mL (Regular) or 50 mL (Large).
 4. Whisk with W1 for 15 seconds in a "W" motion until there are no lumps.
 5. Pour the matcha into the shaker. Top up with milk to the fill line.
 6. Shake for 10 seconds and pour into the cup.
@@ -588,7 +588,7 @@ The recipe cards below follow the steps in section 5.1 unless they say otherwise
 
 7.4.4 Ice level for blended drinks is fixed. Do not change it. Sweetness can be changed (default 50%).
 
-7.4.5 Rinse B1 with water straight after every drink. Wash B1 with soap before switching between Taro Ice Blend (milk) and Mango Ice Blend (no milk) (SOP-4, section 3.5).
+7.4.5 Rinse B1 with water straight after every drink. Wash and sanitise B1 before switching between Taro Ice Blend (milk) and Mango Ice Blend (no milk) (SOP-4, section 3.5).
 
 ### 7.5 Hot drinks
 
@@ -673,3 +673,13 @@ The recipe cards below follow the steps in section 5.1 unless they say otherwise
 ## 11. Who to Ask
 
 11.1 For any question this SOP does not answer, ask the Shift Supervisor. If there is no Shift Supervisor on duty, call the Manager on the on-duty phone. The number is on the notice board.
+
+---
+
+## 12. Revision History
+
+| Version | Date | Changes |
+|---|---|---|
+| 1.0 | 11 December 2026 | First draft |
+| 3.0 | 18 December 2026 | Full version added to the team repository |
+| 3.1 | 1 January 2027 | Syrup goes in after the ice (3.2.2). New jug MJ-2 for matcha water (4.3.2, 4.6, 7.2). Shaker and blender are washed and sanitised between milk and no-milk drinks (5.2.1, 7.4.5). |

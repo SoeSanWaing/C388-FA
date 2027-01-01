@@ -1,7 +1,7 @@
 # SOP-4: Allergens, Hygiene, Cleaning and Incident Response
 
 **Shop:** Sunny Sip Bubble Tea (fictional shop for a student project)
-**Document ID:** SOP-4 | **Version:** 3.0 | **Effective:** 1 January 2027
+**Document ID:** SOP-4 | **Version:** 3.1 | **Effective:** 1 January 2027
 **Owner:** Shop Manager | **Applies to:** All crew
 
 > This is a fictional document. All rules and numbers are invented for a student project. It is not real food-safety, medical or legal advice.
@@ -122,11 +122,11 @@ Sunny Sip lists two allergens in its recipes: **milk** and **egg**.
 
 3.5.1 Shakers S1 and S2 come in two sets. **Red-dot shakers** are for drinks with milk. **Blue-dot shakers** are for drinks with no milk. Never swap the sets.
 
-3.5.2 If no blue-dot shaker is clean, wash a red-dot shaker with detergent, rinse it and dry it before using it for a drink with no milk.
+3.5.2 If no blue-dot shaker is clean, wash and sanitise a red-dot shaker with the three steps in section 3.5.6 before using it for a drink with no milk.
 
-3.5.3 Blender B1: rinse with water after every drink. Wash with detergent and water before switching between a milk drink (Taro Ice Blend) and a no-milk drink (Mango Ice Blend).
+3.5.3 Blender B1: rinse with water after every drink. Wash and sanitise it (section 3.5.6) before switching between a milk drink (Taro Ice Blend) and a no-milk drink (Mango Ice Blend).
 
-3.5.4 Measuring Jug MJ-1, Whisk W1 and Bowl BW-1: wash and rinse before use for a different recipe, and after every use for matcha.
+3.5.4 Measuring Jugs MJ-1 and MJ-2, Whisk W1 and Bowl BW-1: wash and rinse before use for a different recipe, and after every use for matcha.
 
 3.5.5 Every ingredient has its own utensil (SOP-1, section 4.4). Do not move a utensil from one tub to another. For an allergy order, wash and sanitise the utensils you need before you use them.
 
@@ -231,7 +231,7 @@ Sunny Sip lists two allergens in its recipes: **milk** and **egg**.
 
 5.1.1 Wipe counters and the POS area every 2 hours with Sanitiser Spray SS-1 and a blue cloth. Wipe Scanner QS-1 and the screens at the same time.
 
-5.1.2 Wipe the nozzles of Dispensers D1 and D2 every 4 hours.
+5.1.2 Wipe the nozzles of Dispensers D1 and D2 every 4 hours and at closing.
 
 5.1.3 Empty the bins when they are three-quarters full. Wash your hands afterwards.
 
@@ -245,7 +245,7 @@ Sunny Sip lists two allergens in its recipes: **milk** and **egg**.
 4. Clean the equipment listed in section 5.3.
 5. Wipe all counters and the POS with SS-1.
 6. Mop floors, including under the machines. Empty all bins and tie the bags.
-7. Fill in the Cleaning Log CL-1. The Shift Supervisor signs it.
+7. Fill in the Cleaning Log CR-1. The Shift Supervisor signs it.
 
 ### 5.3 Equipment cleaning schedule
 
@@ -254,15 +254,15 @@ Sunny Sip lists two allergens in its recipes: **milk** and **egg**.
 | Pot A, Pot C, Pot D | After each use | Wash, rinse, air-dry |
 | Colander C1, Long Spoon LS-1, Bowls BW-1 and BW-2, Tray GJ-1, Tea Basket TK-1 | After each use | Wash, rinse, sanitise |
 | Electric Whisk EW-1 | After each use | Remove the whisk heads. Wash and sanitise. Wipe the body. |
-| Shakers S1 and S2, Measuring Jug MJ-1 | Closing, and between milk and no-milk drinks (section 3.5) | Wash and sanitise |
+| Shakers S1 and S2, Measuring Jugs MJ-1 and MJ-2 | Closing, and between milk and no-milk drinks (section 3.5) | Wash and sanitise |
 | Ingredient utensils (PL-1, TL-1, JS-1, AS-1, EP-1, PB-1, CL-1, TP-1, FS-1, FP-1, LT-1, MA-1) | Every 4 hours and at closing. Straight away if dropped. | Wash and sanitise |
 | Matcha Whisk W1 and Bowl BW-1 | After every drink | Wash |
-| Blender B1 | Rinse after every drink. Full wash at closing. | Wash and sanitise the jar, lid and blades |
+| Blender B1 | Rinse after every drink. Full wash at closing, and when switching between a milk and a no-milk drink (section 3.5). | Wash and sanitise the jar, lid and blades |
 | Citrus Press CP-1, Fine Strainer ST-1 | After each use | Wash and sanitise |
 | Cup Sealing Machine SM-1 | Daily at closing | Unplug. When cool, wipe the film plate with a damp cloth. |
 | Tea Brewers TB-2 and TB-3 | Empty and rinse the tanks at closing. CLEAN cycle with descaler every Monday. | See SOP-2 section 6 for brewing |
 | Ice Machine IM-1 | Sanitise scoop IS-1 and its holder daily. Empty, wash and sanitise the machine every Sunday at closing. | Wash and sanitise |
-| Dispensers D1 and D2 | Wipe nozzles daily. Wash the D2 reservoir daily. Wash the D1 reservoir when the syrup bag is changed. | Wash and sanitise |
+| Dispensers D1 and D2 | Wipe nozzles every 4 hours and at closing. Wash the D2 reservoir daily. Wash the D1 reservoir when the syrup bag is changed. | Wash and sanitise |
 | Scanner QS-1, Sticker Printer SP-1, screens DS-1 and CD-1 | Every 2 hours and at closing | Wipe with SS-1 on a blue cloth. Do not spray directly onto the devices. |
 | Hot Water Dispenser HW-1 | Daily | Wipe the outlet |
 | Induction Hob H1 | After each use | Wipe when cool |
@@ -288,7 +288,7 @@ Sunny Sip lists two allergens in its recipes: **milk** and **egg**.
 | Task | Done |
 |---|---|
 | Hygiene check of all crew (section 4.7) | |
-| Fridge F1, F2 and CW-1 temperatures read and written on TL-1 | |
+| Fridge F1, F2 and CW-1 temperatures read and written on TR-1 | |
 | Probe thermometer check done on Mondays (SOP-2, section 9.8) | |
 | Labels checked, expired items discarded and recorded on DG-1 | |
 | SM-1, D1, D2, B1, IM-1 checked (SOP-1, section 10.2) | |
@@ -302,10 +302,10 @@ Sunny Sip lists two allergens in its recipes: **milk** and **egg**.
 | Task | Done |
 |---|---|
 | Pearls, tea in tanks and station milk thrown away and logged | |
-| Fridge and CW-1 temperatures read and written on TL-1 | |
+| Fridge and CW-1 temperatures read and written on TR-1 | |
 | Equipment cleaned (section 5.3) | |
 | Counters, floors and bins done | |
-| Cleaning Log CL-1 and Discard Log DG-1 signed | |
+| Cleaning Log CR-1 and Discard Log DG-1 signed | |
 | Incident Log IL-1 and Equipment Fault Log EF-1 checked | |
 | Staff phones and bags removed from the drink station | |
 
@@ -432,7 +432,7 @@ Sunny Sip lists two allergens in its recipes: **milk** and **egg**.
 1. Keep fridge doors closed. Write down the time the power went out.
 2. Stop making drinks that need power (SM-1, blender, brewers, hot water).
 3. When the power returns, read the temperature of every fridge and CW-1.
-4. Follow SOP-2, section 9.5 for anything that was above 5 degrees Celsius. Use the total time above 5 degrees Celsius to decide: less than 2 hours, 2 to 4 hours, or more than 4 hours.
+4. Follow SOP-2, section 9.5 for anything that was above 5 degrees Celsius. Use the total time above 5 degrees Celsius to decide: less than 2 hours, 2 to 4 hours, or more than 4 hours. Fresh milk is discarded after more than 2 hours (SOP-2, section 8.1.4).
 5. Discard tea that was below 60 degrees Celsius for more than 2 hours.
 6. Pearl discard times keep counting during a power cut. Discard at the time on the label.
 7. Call the Manager.
@@ -463,3 +463,12 @@ Sunny Sip lists two allergens in its recipes: **milk** and **egg**.
 3. Emergency: **995** for ambulance or fire, **999** for police.
 
 8.3 For any question this SOP does not answer, ask the Shift Supervisor. Do not guess.
+
+---
+
+## 9. Revision History
+
+| Version | Date | Changes |
+|---|---|---|
+| 3.0 | 18 December 2026 | Full version added to the team repository |
+| 3.1 | 1 January 2027 | Cleaning Log renamed CR-1 and Temperature Log renamed TR-1. Shaker and blender are washed and sanitised between milk and no-milk drinks (3.5.2, 3.5.3, 5.3). Nozzles wiped every 4 hours and at closing (5.1.2, 5.3). Jug MJ-2 added (3.5.4, 5.3). Warm milk rule added to power cuts (7.7). |

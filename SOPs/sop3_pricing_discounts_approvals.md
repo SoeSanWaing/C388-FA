@@ -1,7 +1,7 @@
 # SOP-3: Pricing, Discounts, Promotions and Approval Limits
 
 **Shop:** Sunny Sip Bubble Tea (fictional shop for a student project)
-**Document ID:** SOP-3 | **Version:** 3.0 | **Effective:** 1 January 2027
+**Document ID:** SOP-3 | **Version:** 3.1 | **Effective:** 1 January 2027
 **Owner:** Shop Manager | **Applies to:** All crew who take orders or handle payments
 
 > This is a fictional document. All prices, limits and rules are invented for a student project.
@@ -289,3 +289,12 @@ All prices are in Singapore dollars and **include GST**. Do not add GST on top.
 8.1 For any discount, refund or price question that this SOP does not answer, ask the Shift Supervisor. If there is no Shift Supervisor on duty, call the Manager on the on-duty phone. The number is on the notice board.
 
 8.2 When you ask, tell them: the order, the amount, what the customer is asking for, and the reason.
+
+---
+
+## 9. Revision History
+
+| Version | Date | Changes |
+|---|---|---|
+| 3.0 | 18 December 2026 | Full version added to the team repository |
+| 3.1 | 1 January 2027 | Revision history added. No change to prices or rules. |
